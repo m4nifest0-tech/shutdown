@@ -49,5 +49,4 @@ Distribuito con licenza **Apache License 2.0**.
 
 Copyright 2026 m4nifest0-tech
 
-Per i dettagli completi consultare il file `LICENSE` oppure il sito ufficiale:
-https://www.apache.org/licenses/LICENSE-2.0
+See the [LICENSE](LICENSE) file for details.
