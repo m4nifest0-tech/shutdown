@@ -50,3 +50,7 @@ Distribuito con licenza **Apache License 2.0**.
 Copyright 2026 m4nifest0-tech
 
 See the [LICENSE](LICENSE) file for details.
+
+## Contact
+
+For questions, issues or collaboration: m4nifest0-tech@m4nifest0.it
