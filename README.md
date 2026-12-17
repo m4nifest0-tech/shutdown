@@ -40,7 +40,7 @@ shutdown -a
 ## Avvertenze
 
 * Le applicazioni aperte verranno chiuse forzatamente.
-* I dati non salvati potrebbero andare persi.
+* I dati che non sono stati salvati potrebbero andare persi.
 * Utilizzare lo script solo quando si è certi di voler spegnere immediatamente il sistema.
 
 ## Licenza
