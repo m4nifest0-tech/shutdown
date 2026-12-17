@@ -41,7 +41,7 @@ shutdown -a
 
 * Le applicazioni aperte verranno chiuse forzatamente.
 * I dati che non sono stati salvati potrebbero andare persi.
-* Utilizzare lo script solo quando si è certi di voler spegnere immediatamente il sistema.
+* Utilizzare lo script solo quando si è certi di voler spegnere il sistema.
 
 ## Licenza
 
