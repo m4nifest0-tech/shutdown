@@ -37,6 +37,8 @@ Entro i 5 secondi è possibile annullare l'operazione eseguendo:
 shutdown -a
 ```
 
+Per provare lo script in sicurezza, aumenta temporaneamente il timeout (per esempio `-t 60`), così hai il tempo di annullare con `shutdown -a`.
+
 ## Avvertenze
 
 * Le applicazioni aperte verranno chiuse forzatamente.
